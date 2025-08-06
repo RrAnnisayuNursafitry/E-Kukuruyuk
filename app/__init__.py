@@ -31,13 +31,13 @@ if not os.path.exists(app.config['DETECT_FOLDER']):
     print(f"Created DETECT_FOLDER: {app.config['DETECT_FOLDER']}")
 # --- Akhir PERBAIKAN ---
 
-app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql+pymysql://root@localhost/db_smart_kukuruyuk'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql+pymysql://root@localhost/kukuruyuk_care'
 app.config['SECRET_KEY'] = os.getenv('SECRET_KEY', 'bukan rahasia')
 app.config['SECURITY_PASSWORD_HASH'] = 'bcrypt'
 app.config['SECURITY_PASSWORD_SALT'] = os.getenv('SECURITY_PASSWORD_SALT', b'asahdjhwquoyo192382qo')
 app.config['JWT_SECRET_KEY'] = os.getenv('JWT_SECRET_KEY', 'qwdu92y17dqsu81')
-app.config['JWT_ACCESS_TOKEN_EXPIRES'] = timedelta(days=1)
-app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(days=1)
+app.config['JWT_ACCESS_TOKEN_EXPIRES'] = timedelta(days=30)
+app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(days=30)
 
 ALLOWED_EXTENSIONS = {'xlsx'}
 
@@ -90,7 +90,7 @@ app.config.update(
     MAIL_PORT=587,
     MAIL_USE_TLS=True,
     MAIL_USERNAME=os.getenv('MAIL_USERNAME', 'kukuruyukcare@gmail.com'),
-    MAIL_PASSWORD=os.getenv('MAIL_PASSWORD', 'vsxu tuzu geky btjp'))
+    MAIL_PASSWORD=os.getenv('MAIL_PASSWORD', 'btja bcec umxg uebo'))
 mail = Mail(app)
 s = URLSafeTimedSerializer(app.config['JWT_SECRET_KEY'])
 jwt = JWTManager(app)

@@ -123,7 +123,7 @@ def deteksi_terbanyak():
     return render_template('admin/deteksi_terbanyak.html', names=names, jml_kasus=jml_kasus)
 
 # Halaman Detail Hasil Deteksi
-@app.route('/admin/history_konsultasi/<id>')
+@app.route('/admin/history_deteksi/<id>')
 @login_role_required('admin')
 def admin_hasil_deteksi(id):
     history_record = History.query.filter_by(id=id).first()

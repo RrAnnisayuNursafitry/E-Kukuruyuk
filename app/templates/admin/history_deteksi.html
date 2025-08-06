@@ -312,8 +312,6 @@
                   <td>{{ i.tanggal_deteksi  }}</td>
                   <td>{{ i.hasil_deteksi }}</td>
                   <td>
-                    <button class="btn btn-custom-info mb-2 bg-info text-white" onclick="window.open('/admin/history_deteksi/{{ i.id }}', '_blank');">Detail</button>
-                    <button class="btn btn-custom-warning mb-2 bg-warning text-white" onclick="showModal('edit', '{{ i.id }}', '{{ i.nama_user }}','{{ i.tanggal_deteksi }}', '{{ i.hasil_deteksi }}')"> Edit Data </button>
                     <button class="btn btn-custom-danger mb-2 bg-danger text-white" onclick="showModal('delete', '{{ i.id }}')"> Hapus Data </button>
                   </td>
                 </tr>
